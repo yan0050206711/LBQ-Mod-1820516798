@@ -1,0 +1,303 @@
+﻿<ThingDefs><List>
+
+
+
+
+
+<ThingDef Type="Item" Name="Item_PanTaoWoodLeftover" Parent="LeftoverMaterialBase">
+	<ThingName>蟠桃木角料</ThingName>
+	<ElementKind>Mu</ElementKind>
+	<Desc>混杂了碎蟠桃木的建筑余料，可以用来铺地板或砌屋檐。</Desc>
+	<Color>a53b10</Color>
+	<Flammability>
+		<BurningPoint>1500</BurningPoint>
+	</Flammability>
+	<Beauty>24</Beauty>
+	<Rate>9</Rate>
+	<Item>
+		<Prices>
+			<TalkType>1</TalkType>
+			<BaseCount>1</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="1" FriendPoint="1"/>
+				<SalePrice Value="0" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="2" />
+				<SalePrice Value="0" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="1" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<FuelMultiplier>1</FuelMultiplier>
+		<BeMade>
+			<WorkToMake>20</WorkToMake>
+			<Quality>0</Quality>
+			<CostItems>
+				<Item name = "Item_PanTaoWood" count = "1"/>
+			</CostItems>
+		</BeMade> 
+		<BeMaterial>
+			<NamePrefix>蟠桃木</NamePrefix>
+			<RateWhenBeMain>9</RateWhenBeMain>
+			
+			<StuffTexPath>res/mattex/mtl_wood2</StuffTexPath>
+			<ColorWhenBeFloor>a53b10</ColorWhenBeFloor>
+			<ColorWhenBeRoof>fc6b49</ColorWhenBeRoof>
+			
+			<BurningPointWhenBeMain>1500</BurningPointWhenBeMain>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>24</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>12</ElementPowerWhenBeMain>
+		</BeMaterial>
+	</Item>
+</ThingDef>
+
+
+<ThingDef Type="Item" Name="Item_JinLingJingLeftoverYC" Parent="LeftoverMaterialBase">
+	<ThingName>金灵晶角料</ThingName>
+	<ElementKind>Jin</ElementKind>
+	<Desc>金灵晶切成的角料，可以用来铺地板或砌屋檐。</Desc>
+	<Color>fdef1d</Color>
+	<Flammability>
+		<BurningPoint>12000</BurningPoint>
+	</Flammability>
+	<Item>
+		<Prices>
+			<TalkType>2</TalkType>
+			<BaseCount>5</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="15"/>
+				<SalePrice Value="0" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="30" />
+				<SalePrice Value="0" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="1" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<BeMade>
+			<WorkToMake>20</WorkToMake>
+			<Quality>0</Quality>
+			<CostItems>
+				<Item name = "Item_JinLingJingYC" count = "1"/>
+			</CostItems>
+		</BeMade> 
+		<BeMaterial>
+			<NamePrefix>金灵晶</NamePrefix>
+			<RateWhenBeMain>9</RateWhenBeMain>
+			
+			<StuffTexPath>res/mattex/mtl_xingsui</StuffTexPath>
+			<ColorWhenBeFloor>FFA500FF</ColorWhenBeFloor>
+			<ColorWhenBeRoof>feed1a</ColorWhenBeRoof>
+			
+			<BurningPointWhenBeMain>12000</BurningPointWhenBeMain>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>12</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>10</ElementPowerWhenBeMain>
+		</BeMaterial>
+	</Item>
+</ThingDef>
+
+
+<ThingDef Type="Item" Name="Item_MuLingJingLeftoverYC" Parent="LeftoverMaterialBase">
+	<ThingName>木灵晶角料</ThingName>
+	<ElementKind>Mu</ElementKind>
+	<Desc>木灵晶切成的角料，可以用来铺地板或砌屋檐。</Desc>
+	<Color>228B22FF</Color>
+	<Flammability>
+		<BurningPoint>12000</BurningPoint>
+	</Flammability>
+	<Item>
+		<Prices>
+			<TalkType>2</TalkType>
+			<BaseCount>5</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="15"/>
+				<SalePrice Value="0" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="30" />
+				<SalePrice Value="0" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="1" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<BeMade>
+			<WorkToMake>20</WorkToMake>
+			<Quality>0</Quality>
+			<CostItems>
+				<Item name = "Item_MuLingJingYC" count = "1"/>
+			</CostItems>
+		</BeMade> 
+		<BeMaterial>
+			<NamePrefix>木灵晶</NamePrefix>
+			<RateWhenBeMain>9</RateWhenBeMain>
+			
+			<StuffTexPath>res/mattex/mtl_xingsui</StuffTexPath>
+			<ColorWhenBeFloor>00FF0088</ColorWhenBeFloor>
+			<ColorWhenBeRoof>2ae300</ColorWhenBeRoof>
+			
+			<BurningPointWhenBeMain>12000</BurningPointWhenBeMain>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>12</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>10</ElementPowerWhenBeMain>
+		</BeMaterial>
+	</Item>
+</ThingDef>
+
+<ThingDef Type="Item" Name="Item_ShuiLingJingLeftoverYC" Parent="LeftoverMaterialBase">
+	<ThingName>水灵晶角料</ThingName>
+	<ElementKind>Shui</ElementKind>
+	<Desc>水灵晶切成的角料，可以用来铺地板或砌屋檐。</Desc>
+	<Color>0000FFFF</Color>
+	<Flammability>
+		<BurningPoint>12000</BurningPoint>
+	</Flammability>
+	<Item>
+		<Prices>
+			<TalkType>2</TalkType>
+			<BaseCount>5</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="15"/>
+				<SalePrice Value="0" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="30" />
+				<SalePrice Value="0" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="1" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<BeMade>
+			<WorkToMake>20</WorkToMake>
+			<Quality>0</Quality>
+			<CostItems>
+				<Item name = "Item_ShuiLingJingYC" count = "1"/>
+			</CostItems>
+		</BeMade> 
+		<BeMaterial>
+			<NamePrefix>水灵晶</NamePrefix>
+			<RateWhenBeMain>9</RateWhenBeMain>
+			
+			<StuffTexPath>res/mattex/mtl_xingsui</StuffTexPath>
+			<ColorWhenBeFloor>5c78ff</ColorWhenBeFloor>
+			<ColorWhenBeRoof>4f45fd</ColorWhenBeRoof>
+			
+			<BurningPointWhenBeMain>12000</BurningPointWhenBeMain>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>12</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>10</ElementPowerWhenBeMain>
+		</BeMaterial>
+	</Item>
+</ThingDef>
+
+
+<ThingDef Type="Item" Name="Item_HuoLingJingLeftoverYC" Parent="LeftoverMaterialBase">
+	<ThingName>火灵晶角料</ThingName>
+	<ElementKind>Huo</ElementKind>
+	<Desc>火灵晶切成的角料，可以用来铺地板或砌屋檐。</Desc>
+	<Color>8B4513FF</Color>8B4513FF
+	<Flammability>
+		<BurningPoint>12000</BurningPoint>
+	</Flammability>
+	<Item>
+		<Prices>
+			<TalkType>2</TalkType>
+			<BaseCount>5</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="15"/>
+				<SalePrice Value="0" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="30" />
+				<SalePrice Value="0" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="1" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<BeMade>
+			<WorkToMake>20</WorkToMake>
+			<Quality>0</Quality>
+			<CostItems>
+				<Item name = "Item_HuoLingJingYC" count = "1"/>
+			</CostItems>
+		</BeMade> 
+		<BeMaterial>
+			<NamePrefix>火灵晶</NamePrefix>
+			<RateWhenBeMain>9</RateWhenBeMain>
+			
+			<StuffTexPath>res/mattex/mtl_xingsui</StuffTexPath>
+			<ColorWhenBeFloor>FF000088</ColorWhenBeFloor>
+			<ColorWhenBeRoof>fa6f00</ColorWhenBeRoof>
+			
+			<BurningPointWhenBeMain>12000</BurningPointWhenBeMain>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>12</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>10</ElementPowerWhenBeMain>
+		</BeMaterial>
+	</Item>
+</ThingDef>
+
+
+<ThingDef Type="Item" Name="Item_TuLingJingLeftoverYC" Parent="LeftoverMaterialBase">
+	<ThingName>土灵晶角料</ThingName>
+	<ElementKind>Tu</ElementKind>
+	<Desc>土灵晶切成的角料，可以用来铺地板或砌屋檐。</Desc>
+	<Color>FFA500FF</Color>
+	<Flammability>
+		<BurningPoint>12000</BurningPoint>
+	</Flammability>
+	<Item>
+		<Prices>
+			<TalkType>2</TalkType>
+			<BaseCount>5</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="15"/>
+				<SalePrice Value="0" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="30" />
+				<SalePrice Value="0" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="1" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<BeMade>
+			<WorkToMake>20</WorkToMake>
+			<Quality>0</Quality>
+			<CostItems>
+				<Item name = "Item_TuLingJingYC" count = "1"/>
+			</CostItems>
+		</BeMade> 
+		<BeMaterial>
+			<NamePrefix>土灵晶</NamePrefix>
+			<RateWhenBeMain>9</RateWhenBeMain>
+			
+			<StuffTexPath>res/mattex/mtl_xingsui</StuffTexPath>
+			<ColorWhenBeFloor>8B4513FF</ColorWhenBeFloor>
+			<ColorWhenBeRoof>aa8b2e</ColorWhenBeRoof>
+			
+			<BurningPointWhenBeMain>12000</BurningPointWhenBeMain>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>12</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>10</ElementPowerWhenBeMain>
+		</BeMaterial>
+	</Item>
+</ThingDef>
+
+
+</List></ThingDefs>
